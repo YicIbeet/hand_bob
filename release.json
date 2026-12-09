@@ -1,0 +1,40 @@
+{
+  "mod_id": "hand_bob",
+  "dir_name": "hand_bob",
+  "display_name": "Hand Bob",
+  "display_name_zh": "手部摇晃",
+  "version": "1.0.0",
+  "license": "MIT",
+  "dependencies": {
+    "minecraft": "[1.21.1,1.22)",
+    "neoforge": "[21.1.244,)"
+  },
+  "jar": "build/libs/hand_bob-1.0.0.jar",
+  "summary": [
+    "Drives first-person hand bobbing from its own config.",
+    "New apply_when_view_bobbing_off toggle: disable the mod only while View Bobbing is off.",
+    "The vanilla View Bobbing option still controls the world camera.",
+    "Client-side only; safe on servers."
+  ],
+  "include": [
+    "build/libs/hand_bob-1.0.0.jar",
+    "docs_release/安装说明.md"
+  ],
+  "scan": {
+    "forbidden_in_text_files": [
+      "C:\\\\Users",
+      "1.21.1NeoForge21.1.244",
+      "MCW",
+      "TODO",
+      "test_offline",
+      "make_release",
+      "docs_release"
+    ],
+    "forbidden_in_jar_entries": [
+      "probes/",
+      "testconfig/",
+      "tools/"
+    ],
+    "note": "jar only contains classes / mixin config / META-INF/neoforge.mods.toml / lang."
+  }
+}

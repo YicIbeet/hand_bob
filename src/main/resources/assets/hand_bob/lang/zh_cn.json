@@ -1,0 +1,11 @@
+{
+  "hand_bob.configuration.title": "手部摇晃",
+  "hand_bob.configuration.enabled": "手部摇晃",
+  "hand_bob.configuration.enabled.tooltip": "手部摇晃独立于原版视角摇晃；关闭后手部完全不晃。",
+  "hand_bob.configuration.apply_when_view_bobbing_off": "视角摇晃关闭时生效",
+  "hand_bob.configuration.apply_when_view_bobbing_off.tooltip": "关闭本项后，原版视角摇晃关闭时手部不晃；原版视角摇晃打开时仍按模组配置晃。",
+  "hand_bob.configuration.strength": "摇晃强度",
+  "hand_bob.configuration.strength.tooltip": "0 = 无动作，1 = 原版振幅。",
+  "hand_bob.configuration.rotations": "保留旋转",
+  "hand_bob.configuration.rotations.tooltip": "是否保留原版的 Z / X 旋转；关闭后只保留平移。"
+}

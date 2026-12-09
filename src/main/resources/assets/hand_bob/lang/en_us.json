@@ -1,0 +1,11 @@
+{
+  "hand_bob.configuration.title": "Hand Bob",
+  "hand_bob.configuration.enabled": "Hand Bobbing",
+  "hand_bob.configuration.enabled.tooltip": "Controls first-person hand bobbing independently of View Bobbing. Off = no hand bob.",
+  "hand_bob.configuration.apply_when_view_bobbing_off": "Apply When View Bobbing Is Off",
+  "hand_bob.configuration.apply_when_view_bobbing_off.tooltip": "If off, Hand Bob does nothing while the game's View Bobbing is disabled. It still works when View Bobbing is on.",
+  "hand_bob.configuration.strength": "Hand Bob Strength",
+  "hand_bob.configuration.strength.tooltip": "0 = no motion, 1 = vanilla amplitude.",
+  "hand_bob.configuration.rotations": "Hand Bob Rotation",
+  "hand_bob.configuration.rotations.tooltip": "Also apply the vanilla Z/X rotations. Off = translation only."
+}

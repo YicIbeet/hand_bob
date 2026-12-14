@@ -1,0 +1,46 @@
+{
+  "mod_id": "hand_bob",
+  "dir_name": "hand_bob",
+  "display_name": "Hand Bob",
+  "display_name_zh": "手部摇晃",
+  "version": "1.0.0",
+  "license": "MIT",
+  "package_suffix": "1.18.2",
+  "dependencies": {
+    "minecraft": "[1.18.2,1.19)",
+    "forge": "[40.3.11,41)"
+  },
+  "jar": "build/libs/hand_bob-1.0.0.jar",
+  "summary": [
+    "第一人称手部摇晃由本模组配置控制；原版「视角摇晃」仍然控制世界相机。",
+    "enabled：手部总开关；false = 手部完全不晃（连原版手部 bob 也砍掉）。",
+    "apply_when_view_bobbing_off：原版视角摇晃关闭时是否生效；视角摇晃打开时该键不参与。",
+    "strength：手部振幅倍率 0 = 无动作、1 = 原版振幅；rotations：是否保留原版 Z/X 旋转。",
+    "纯客户端；专用服务器不需要安装，多人服可用；服务器没装也不会在列表标红。",
+    "1.18.2 / Forge 40.3.11 移植版：行为、4 个配置键与默认值与 1.21.1 的 1.0.0 一致。"
+  ],
+  "include": [
+    "build/libs/hand_bob-1.0.0.jar",
+    "docs_release/安装说明.md"
+  ],
+  "scan": {
+    "forbidden_in_text_files": [
+      "C:\\Users",
+      "1.18.2Forge40.3.11",
+      "MCW",
+      "TODO",
+      "阶段",
+      "Phase",
+      "test_offline",
+      "make_release",
+      "docs_release"
+    ],
+    "forbidden_in_jar_entries": [
+      "probes/",
+      "testconfig/",
+      "tools/",
+      "backup/"
+    ],
+    "note": "jar 里只应有 class / META-INF/mods.toml / pack.mcmeta / hand_bob.mixins.json；文本扫描针对随包文本文件（含脚本生成的 版本信息.md）。"
+  }
+}
